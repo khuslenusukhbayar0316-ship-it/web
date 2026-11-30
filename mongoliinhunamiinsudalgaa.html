@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Монгол орны эдийн засаг ба хүн амын судалгаа</title>
+<meta name="description" content="Монгол орны эдийн засаг ба хүн амын судалгаа: хүн ам зүй, салбар, гадаад худалдаа.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="logo" href="#">МОНГОЛ СУДАЛГАА</a>
+    <input type="checkbox" id="tgl"><label class="burger" for="tgl">&#9776;</label>
+    <nav>
+      <ul>
+        <li><a href="#" data-v="home">Нүүр</a></li>
+        <li><a href="#population" data-v="population">Хүн ам</a>
+          <ul class="sub">
+            <li><a href="#population">Үзүүлэлт ба бүтэц</a></li>
+            <li><a href="#regions">Бүс нутаг</a></li>
+          </ul></li>
+        <li><a href="#economy" data-v="economy">Эдийн засаг</a>
+          <ul class="sub">
+            <li><a href="#economy">Макро үзүүлэлт</a></li>
+            <li><a href="#sectors">Салбарууд</a></li>
+            <li><a href="#trade">Гадаад худалдаа</a></li>
+          </ul></li>
+        <li><a href="#data" data-v="data">Хүснэгт</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME -->
+<div class="view" id="v-home">
+  <div class="hero">
+    <h1>Монгол орны эдийн засаг<br>ба хүн амын судалгаа</h1>
+    <p>Хүн ам зүй, эдийн засгийн бүтэц, салбар, гадаад худалдааны мэдээллийг нэг дороос. Ангилал бүрийг дарж дэлгэрэнгүйг үзнэ үү.</p>
+    <a class="btn" href="#population">Судалгаа эхлэх</a>
+  </div>
+  <main>
+    <h2>Ангиллууд</h2>
+    <p class="lead">Дарж дэлгэрэнгүй мэдээлэл үзнэ үү.</p>
+    <div class="grid">
+      <button class="card" onclick="location.hash='population'"><h3>Хүн ам</h3><p>Тоо, насны бүтэц, хотжилт, суурьшил.</p></button>
+      <button class="card" onclick="location.hash='regions'"><h3>Бүс нутаг</h3><p>Хүн амын байршил ба төвлөрөл.</p></button>
+      <button class="card" onclick="location.hash='economy'"><h3>Эдийн засаг</h3><p>ДНБ, өсөлт, инфляц, төгрөг.</p></button>
+      <button class="card" onclick="location.hash='sectors'"><h3>Салбарууд</h3><p>Уул уурхай, мал аж ахуй, аялал жуулчлал.</p></button>
+      <button class="card" onclick="location.hash='trade'"><h3>Гадаад худалдаа</h3><p>Экспорт, импорт, худалдааны түнш.</p></button>
+      <button class="card" onclick="location.hash='data'"><h3>Хүснэгт</h3><p>Гол үзүүлэлтийн хураангуй.</p></button>
+    </div>
+  </main>
+</div>
+
+<!-- POPULATION -->
+<div class="view" id="v-population">
+  <main>
+    <h2>Хүн ам</h2>
+    <p class="lead">Дэлхийн хамгийн сийрэг суурьшилтай орнуудын нэг. Тоонууд ойролцоо.</p>
+    <div class="grid" style="margin-bottom:24px">
+      <div class="card stat"><b>~3.5 сая</b><span>Нийт хүн ам</span></div>
+      <div class="card stat"><b>~2.3</b><span>Хүн / км²</span></div>
+      <div class="card stat"><b>~1.6 сая</b><span>Улаанбаатарт</span></div>
+      <div class="card stat"><b>~28</b><span>Дундаж нас</span></div>
+    </div>
+
+    <details>
+      <summary>Насны бүтэц</summary>
+      <div class="more">
+        <p>Монгол улс залуу хүн амтай. Хүн амын гуравны нэг орчим нь 15-аас доош насны хүүхэд, ихэнх нь ажиллах насных байдаг.</p>
+        <div class="facts">
+          <div><b>~30%</b>0-14 нас</div>
+          <div><b>~65%</b>15-64 нас</div>
+          <div><b>~5%</b>65 ба түүнээс дээш</div>
+        </div>
+        <p>Ийм бүтэц нь ойрын жилүүдэд ажиллах хүчний нөөц өндөр байхыг харуулдаг ч ажлын байр бий болгох шаардлагыг нэмэгдүүлнэ.</p>
+      </div>
+    </details>
+
+    <details>
+      <summary>Хотжилт ба шилжилт хөдөлгөөн</summary>
+      <div class="more">
+        <p>Хүн амын ихэнх нь хот суурин газар амьдарч байна. Улаанбаатарт хүн амын төвлөрөл өндөр бөгөөд орон нутгаас нийслэлд шилжих хөдөлгөөн ихтэй.</p>
+        <ul>
+          <li>Хотын хүн ам: ойролцоогоор гуравны хоёр</li>
+          <li>Гэр хороолол: дэд бүтэц, агаарын бохирдлын асуудал</li>
+          <li>Байгалийн гамшиг (зуд, ган) нь шилжилтийг нэмэгдүүлдэг</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>Үндэс, хэл, шашин</summary>
+      <div class="more">
+        <p>Хүн амын дийлэнх нь халх монголчууд. Казах, дөрвөд, буриад зэрэг бусад үндэстэн бас оршин суудаг.</p>
+        <ul>
+          <li>Албан ёсны хэл: монгол хэл</li>
+          <li>Бичиг: кирилл, уламжлалт монгол бичиг</li>
+          <li>Шашин: буддын шашин зонхилдог, шашингүй иргэд ч олон</li>
+        </ul>
+      </div>
+    </details>
+
+    <details>
+      <summary>Боловсрол ба эрүүл мэнд</summary>
+      <div class="more">
+        <p>Бичиг үсгийн мэдлэг өндөр түвшинд байдаг. Дундаж наслалт ойролцоогоор 70 жил орчим.</p>
+        <div class="facts">
+          <div><b>~98%</b>Бичиг үсэгтэй</div>
+          <div><b>~70</b>Дундаж наслалт</div>
+        </div>
+      </div>
+    </details>
+    <p class="note">Эх сурвалж: Үндэсний статистикийн хороо (nso.mn). Хамгийн сүүлийн тоогоор баталгаажуулна уу.</p>
+  </main>
+</div>
+
+<!-- REGIONS -->
+<div class="view" id="v-regions">
+  <main>
+    <h2>Бүс нутгийн хүн ам</h2>
+    <p class="lead">Хүн амын бараг тал хувь нь нийслэлд төвлөрдөг (ойролцоо хувь).</p>
+    <div class="card" style="margin-bottom:24px">
+      <div class="row"><label>Улаанбаатар</label><div class="track"><div class="fill" style="width:48%"></div></div><em>~48%</em></div>
+      <div class="row"><label>Хангайн бүс</label><div class="track"><div class="fill" style="width:20%"></div></div><em>~20%</em></div>
+      <div class="row"><label>Төвийн бүс</label><div class="track"><div class="fill" style="width:14%"></div></div><em>~14%</em></div>
+      <div class="row"><label>Зүүн бүс</label><div class="track"><div class="fill" style="width:10%"></div></div><em>~10%</em></div>
+      <div class="row"><label>Баруун бүс</label><div class="track"><div class="fill" style="width:8%"></div></div><em>~8%</em></div>
+    </div>
+
+    <details>
+      <summary>Улаанбаатар</summary>
+      <div class="more"><p>Улс төр, эдийн засаг, боловсролын төв. Үйлдвэрлэл, үйлчилгээний ихэнх нь энд төвлөрдөг тул ажил хайгчдын гол чиглэл болдог.</p></div>
+    </details>
+    <details>
+      <summary>Хангайн бүс</summary>
+      <div class="more"><p>Мал аж ахуй, хөдөө аж ахуй, байгалийн үзэсгэлэнт газар, аялал жуулчлалаараа онцлог.</p></div>
+    </details>
+    <details>
+      <summary>Төвийн бүс</summary>
+      <div class="more"><p>Нийслэлтэй ойр тул хөдөө аж ахуй, үйлдвэрлэл, уул уурхайн хөгжилтэй. Говийн аймгууд уул уурхайн гол ордуудтай.</p></div>
+    </details>
+    <details>
+      <summary>Зүүн бүс</summary>
+      <div class="more"><p>Тал нутаг, мал аж ахуй, газрын тос, хөдөө аж ахуйн боломжтой.</p></div>
+    </details>
+    <details>
+      <summary>Баруун бүс</summary>
+      <div class="more"><p>Өндөр уул, нуур, олон үндэстэн оршин суудаг. Мал аж ахуй ба аялал жуулчлал гол үүрэгтэй.</p></div>
+    </details>
+  </main>
+</div>
+
+<!-- ECONOMY -->
+<div class="view" id="v-economy">
+  <main>
+    <h2>Эдийн засгийн ерөнхий байдал</h2>
+    <p class="lead">Уул уурхайд суурилсан, экспортоос хамааралтай эдийн засаг.</p>
+
+    <details>
+      <summary>Дотоодын нийт бүтээгдэхүүн (ДНБ)</summary>
+      <div class="more">
+        <div class="facts"><div><b>~20 тэрбум $</b>ДНБ (ойролцоо)</div></div>
+        <p>Уул уурхайн үнэ, Хятад руу чиглэсэн экспортын эрэлт ДНБ-д шууд нөлөөлдөг.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Эдийн засгийн өсөлт</summary>
+      <div class="more">
+        <p>Сүүлийн жилүүдэд өсөлт 5-7% орчим байсан боловч түүхий эдийн үнэ, цаг агаар, гадаад эрэлтээс хамаарч хэлбэлздэг.</p>
+        <ul><li>Өсөлтийн гол хөдөлгүүр: нүүрс, зэс, алтны экспорт</li><li>Эрсдэл: нэг төрлийн түүхий эд ба нэг зах зээлд тулгуурласан байдал</li></ul>
+      </div>
+    </details>
+    <details>
+      <summary>Инфляц ба үнэ</summary>
+      <div class="more"><p>Хүнс, шатахууны үнэ, гадаад валютын ханш инфляцад голлон нөлөөлдөг. Монголбанк мөнгөний бодлогоор тогтвортой байлгахыг зорьдог.</p></div>
+    </details>
+    <details>
+      <summary>Үндэсний валют: төгрөг</summary>
+      <div class="more"><p>Төгрөгийн ханш гадаад валютын нөөц, экспортын орлого, импортын хэрэгцээнээс хамаарна. Ханшийн хэлбэлзэл импортын барааны үнэд шууд нөлөөлнө.</p></div>
+    </details>
+    <details>
+      <summary>Төсөв ба өр</summary>
+      <div class="more"><p>Төсвийн орлого уул уурхайн роялти, татвараас ихээхэн хамаардаг. Гадаад өрийн хэмжээ ДНБ-тэй харьцуулахад өндөр түвшинд байгаа нь анхаарах асуудал.</p></div>
+    </details>
+  </main>
+</div>
+
+<!-- SECTORS -->
+<div class="view" id="v-sectors">
+  <main>
+    <h2>Эдийн засгийн салбарууд</h2>
+    <p class="lead">ДНБ-д эзлэх хувь (ойролцоо, жилээр өөрчлөгдөнө).</p>
+    <div class="card" style="margin-bottom:24px">
+      <div class="row"><label>Уул уурхай</label><div class="track"><div class="fill" style="width:24%"></div></div><em>~24%</em></div>
+      <div class="row"><label>Худалдаа, үйлчилгээ</label><div class="track"><div class="fill" style="width:20%"></div></div><em>~20%</em></div>
+      <div class="row"><label>Хөдөө аж ахуй</label><div class="track"><div class="fill" style="width:11%"></div></div><em>~11%</em></div>
+      <div class="row"><label>Барилга, үйлдвэрлэл</label><div class="track"><div class="fill" style="width:10%"></div></div><em>~10%</em></div>
+      <div class="row"><label>Тээвэр, мэдээлэл</label><div class="track"><div class="fill" style="width:8%"></div></div><em>~8%</em></div>
+    </div>
+
+    <details>
+      <summary>Уул уурхай</summary>
+      <div class="more">
+        <p>Монгол улсын эдийн засгийн гол тулгуур. Экспортын ихэнх хувийг бүрдүүлдэг.</p>
+        <ul><li>Нүүрс: Таван толгой, Нарийн сухайт</li><li>Зэс, алт: Оюу толгой</li><li>Төмрийн хүдэр, цайрт хүдэр, газрын ховор элемент</li></ul>
+      </div>
+    </details>
+    <details>
+      <summary>Мал аж ахуй ба хөдөө аж ахуй</summary>
+      <div class="more">
+        <p>Нүүдлийн мал аж ахуй уламжлалт соёлын үндэс бөгөөд хөдөөгийн олон иргэний гол орлого.</p>
+        <ul><li>Таван хошуу мал: тэмээ, адуу, үхэр, хонь, ямаа</li><li>Бүтээгдэхүүн: мах, ноос, ноолуур, арьс шир</li><li>Эрсдэл: зуд, ган</li></ul>
+      </div>
+    </details>
+    <details>
+      <summary>Аялал жуулчлал</summary>
+      <div class="more"><p>Говь цөл, Хөвсгөл нуур, Хархорин, наадам, нүүдлийн соёл жуулчдыг татдаг. Дэд бүтэц, нислэгийн холболтыг сайжруулах шаардлагатай.</p></div>
+    </details>
+    <details>
+      <summary>Эрчим хүч</summary>
+      <div class="more"><p>Цахилгаан үйлдвэрлэл голдуу нүүрсэнд суурилдаг. Салхи, нарны эрчим хүчийг хөгжүүлэх бодлого баримталж байна.</p></div>
+    </details>
+    <details>
+      <summary>Мэдээллийн технологи ба үйлчилгээ</summary>
+      <div class="more"><p>Цахим засаглал, санхүүгийн технологи, дижитал үйлчилгээ хурдацтай хөгжиж буй чиглэл.</p></div>
+    </details>
+  </main>
+</div>
+
+<!-- TRADE -->
+<div class="view" id="v-trade">
+  <main>
+    <h2>Гадаад худалдаа</h2>
+    <p class="lead">Экспорт цөөн төрлийн түүхий эдэд төвлөрдөг.</p>
+
+    <details>
+      <summary>Гол экспортын бүтээгдэхүүн</summary>
+      <div class="more">
+        <p>Экспортын дийлэнх хувийг эрдэс бүтээгдэхүүн эзэлдэг.</p>
+        <ul><li>Нүүрс</li><li>Зэсийн баяжмал</li><li>Алт</li><li>Ноолуур, ноос, мах</li></ul>
+      </div>
+    </details>
+    <details>
+      <summary>Гол импортын бүтээгдэхүүн</summary>
+      <div class="more">
+        <ul><li>Шатахуун</li><li>Машин, тоног төхөөрөмж</li><li>Хүнс, хэрэглээний бараа</li><li>Тээврийн хэрэгсэл</li></ul>
+      </div>
+    </details>
+    <details>
+      <summary>Худалдааны гол түнш</summary>
+      <div class="more">
+        <p>БНХАУ экспортын ихэнх хувийг авдаг. ОХУ шатахууны гол нийлүүлэгч. Бусад түнш: Солонгос, Япон, Герман, АНУ.</p>
+        <div class="facts"><div><b>~90%</b>Хятад руу экспортын хувь (ойролцоо)</div></div>
+      </div>
+    </details>
+    <details>
+      <summary>Тулгамдсан асуудал</summary>
+      <div class="more"><p>Нэг зах зээлээс хэт хамаарах, тээвэр логистикийн зардал өндөр, далайд гарцгүй байдал. Экспортыг төрөлжүүлэх нь стратегийн зорилт.</p></div>
+    </details>
+  </main>
+</div>
+
+<!-- DATA -->
+<div class="view" id="v-data">
+  <main>
+    <h2>Хураангуй хүснэгт</h2>
+    <p class="lead">Гол үзүүлэлтүүд.</p>
+    <div class="tablewrap">
+      <table>
+        <tr><th>Үзүүлэлт</th><th>Утга (ойролцоо)</th><th>Тайлбар</th></tr>
+        <tr><td>Нийт талбай</td><td>1.56 сая км²</td><td>Дэлхийд 18-19-р байр</td></tr>
+        <tr><td>Нийслэл</td><td>Улаанбаатар</td><td>Хүн амын тал орчим нь</td></tr>
+        <tr><td>Хүн ам</td><td>~3.5 сая</td><td>Жил бүр ~1.5% өснө</td></tr>
+        <tr><td>ДНБ</td><td>~20 тэрбум $</td><td>Уул уурхайн хувь нэмэр өндөр</td></tr>
+        <tr><td>Валют</td><td>Төгрөг (MNT)</td><td>Монголбанк</td></tr>
+        <tr><td>Албан ёсны хэл</td><td>Монгол</td><td>Кирилл, уламжлалт бичиг</td></tr>
+      </table>
+    </div>
+    <p class="note">Эх сурвалж: nso.mn, Монголбанк, Дэлхийн банк.</p>
+  </main>
+</div>
+
+<footer>2026 Монгол орны эдийн засаг ба хүн амын судалгаа</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

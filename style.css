@@ -1,0 +1,83 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#000;font-family:Georgia,"Times New Roman",serif;line-height:1.65}
+a{color:inherit}
+
+/* Header and menus */
+header{position:sticky;top:0;z-index:10;background:#000;color:#fff}
+.bar{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:60px}
+.logo{font-weight:700;letter-spacing:.5px;text-decoration:none;color:#fff}
+nav ul{list-style:none;margin:0;padding:0;display:flex}
+nav li{position:relative}
+nav a{display:block;padding:20px 14px;color:#fff;text-decoration:none;font-family:Arial,sans-serif;font-size:.9rem}
+nav a:hover,nav a.on{background:#fff;color:#000}
+.sub{display:none;position:absolute;top:100%;left:0;min-width:210px;background:#000;border:1px solid #fff;flex-direction:column}
+.sub a{padding:12px 16px;border-bottom:1px solid #333}
+li:hover>.sub,li:focus-within>.sub{display:flex}
+#tgl,.burger{display:none}
+
+/* Views */
+.view{display:none;animation:fade .3s}
+.view.show{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+main{max-width:1100px;margin:auto;padding:0 20px 60px}
+.hero{background:#000;color:#fff;text-align:center;padding:90px 20px}
+.hero h1{margin:0 0 14px;font-size:clamp(1.7rem,4.5vw,3rem);font-weight:400;letter-spacing:1px}
+.hero p{max-width:640px;margin:0 auto 28px;color:#ccc;font-family:Arial,sans-serif}
+.btn{display:inline-block;background:#fff;color:#000;padding:12px 28px;border:2px solid #fff;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;cursor:pointer}
+.btn:hover{background:#000;color:#fff}
+h2{font-size:2rem;font-weight:400;margin:48px 0 6px;border-bottom:3px solid #000;padding-bottom:10px}
+.lead{color:#555;font-family:Arial,sans-serif;margin:0 0 26px}
+.note{font-size:.85rem;color:#555;font-family:Arial,sans-serif;margin-top:14px}
+
+/* Cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{border:2px solid #000;padding:22px;background:#fff;text-align:left;font:inherit;color:inherit}
+button.card{cursor:pointer;transition:.2s}
+button.card:hover{background:#000;color:#fff}
+.card h3{margin:0 0 6px;font-size:1.15rem}
+.card p{margin:0;font-family:Arial,sans-serif;font-size:.92rem;color:inherit;opacity:.8}
+.stat b{display:block;font-size:2.2rem;font-weight:400}
+.stat span{font-family:Arial,sans-serif;font-size:.88rem;color:#555}
+
+/* Click-to-expand categories */
+details{border:2px solid #000;margin-bottom:12px}
+summary{cursor:pointer;list-style:none;padding:18px 22px;font-size:1.1rem;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.6rem;font-weight:400;font-family:Arial,sans-serif}
+details[open] summary{background:#000;color:#fff}
+details[open] summary::after{content:"\2212"}
+.more{padding:20px 22px;font-family:Arial,sans-serif;font-size:.95rem}
+.more p{margin:0 0 12px}
+.more ul{margin:0 0 12px;padding-left:20px}
+.more li{margin-bottom:4px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}
+.facts div{border:1px solid #000;padding:12px;text-align:center}
+.facts b{display:block;font-size:1.4rem;font-family:Georgia,serif;font-weight:400}
+
+/* Bars */
+.row{display:flex;align-items:center;gap:12px;margin:10px 0;font-family:Arial,sans-serif;font-size:.9rem}
+.row label{width:150px;flex:none}
+.track{flex:1;height:16px;border:1px solid #000}
+.fill{height:100%;background:#000}
+.row em{width:46px;text-align:right;font-style:normal}
+
+/* Table */
+.tablewrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-family:Arial,sans-serif;font-size:.95rem}
+th{background:#000;color:#fff;text-align:left;padding:12px 14px}
+td{padding:12px 14px;border-bottom:1px solid #000}
+tr:hover td{background:#eee}
+
+footer{background:#000;color:#bbb;text-align:center;padding:26px 20px;font-family:Arial,sans-serif;font-size:.88rem}
+
+@media (max-width:840px){
+  .burger{display:block;color:#fff;font-size:1.6rem;cursor:pointer;padding:8px}
+  nav{display:none;position:absolute;top:60px;left:0;right:0;background:#000;border-top:1px solid #333}
+  #tgl:checked~nav{display:block}
+  nav ul{flex-direction:column}
+  nav a{padding:14px 20px;border-bottom:1px solid #222}
+  .sub{display:flex;position:static;border:0}
+  .sub a{padding-left:38px}
+  .row label{width:105px}
+}
